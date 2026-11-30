@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.2.7](https://github.com/vergissberlin/railwayapp-email/compare/v0.2.6...v0.2.7) (2026-11-30)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @types/node to v26.6.11 ([#30](https://github.com/vergissberlin/railwayapp-email/issues/30)) ([f2a6148](https://github.com/vergissberlin/railwayapp-email/commit/f2a614874ca8c87691d881a1bc0c832f66cc5c9f))
+* **deps:** update dependency nodemailer to v10.6.1 ([#29](https://github.com/vergissberlin/railwayapp-email/issues/29)) ([4f9172a](https://github.com/vergissberlin/railwayapp-email/commit/4f9172af6fa26ab1df32c6fcc05af97f8116adf5))
+
 ## [0.2.6](https://github.com/vergissberlin/railwayapp-email/compare/v0.2.5...v0.2.6) (2026-11-09)
 
 
