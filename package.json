@@ -23,7 +23,7 @@
         "typescript": "7.1.2"
     },
     "devDependencies": {
-        "nodemon": "3.1.14"
+        "nodemon": "3.1.15"
     },
     "keywords": []
 }
